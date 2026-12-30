@@ -1,0 +1,152 @@
+﻿{
+  "_meta": {
+    "roomId": "ROOM_5",
+    "roomName": "Gulshan-e-Gulab Spatial Audio",
+    "roomNameUrdu": "Ú¯Ù„Ø´Ù†Ù Ú¯Ù„Ø§Ø¨ â€” Ø¢ÙˆØ§Ø²ÛŒÚº",
+    "description": "Controls master and per-species volumeDb, synth vs file sourceMode, call intervals, footstep stride, and puddle splash boost.",
+    "whereToPutAudio": "Place optional real MP3/WAV recordings inside public/gulshan-e-gulab/audio/ and switch sourceMode to \"file\".",
+    "whereToPutImages": "N/A",
+    "fieldGuide": {
+      "volumeDb": "Decibels per sound (-60 silent, -20 gentle background, -12 clear birds, 0 full).",
+      "sourceMode": "\"synth\" uses zero-download procedural audio; \"file\" plays audioUrls with synth fallback."
+    }
+  },
+  "schemaVersion": 1,
+  "roomTitle": "Ú¯Ù„Ø´Ù†Ù Ú¯Ù„Ø§Ø¨",
+  "audioBaseUrl": "",
+  "masterVolumeDb": 0,
+  "fadeInMs": 450,
+  "fadeOutMs": 400,
+  "sounds": {
+    "waterfall": {
+      "enabled": true,
+      "sourceMode": "synth",
+      "audioUrls": ["/gulshan-e-gulab/audio/waterfall.mp3"],
+      "volumeDb": -20,
+      "loop": true,
+      "minDistance": 2.2,
+      "maxDistance": 18.0,
+      "lowpassMinHz": 950,
+      "lowpassMaxHz": 4200
+    },
+    "breeze": {
+      "enabled": true,
+      "sourceMode": "synth",
+      "audioUrls": ["/gulshan-e-gulab/audio/breeze.mp3"],
+      "volumeDb": -22,
+      "loop": true
+    },
+    "koel": {
+      "enabled": true,
+      "sourceMode": "file",
+      "audioUrls": ["/gulshan-e-gulab/audio/koyal-bird-voice-2071-tonosparawhatsap-1-30863-1-49782.mp3"],
+      "volumeDb": -12,
+      "loop": false,
+      "intervalMinSec": 6.5,
+      "intervalMaxSec": 13.0,
+      "playbackRateJitter": 0.06,
+      "stereoPan": true
+    },
+    "pigeon": {
+      "enabled": true,
+      "sourceMode": "synth",
+      "audioUrls": ["/gulshan-e-gulab/audio/pigeon-coo.mp3"],
+      "volumeDb": -16,
+      "loop": false,
+      "intervalMinSec": 7.0,
+      "intervalMaxSec": 15.0,
+      "playbackRateJitter": 0.08,
+      "stereoPan": true
+    },
+    "swan": {
+      "enabled": true,
+      "sourceMode": "synth",
+      "audioUrls": ["/gulshan-e-gulab/audio/swan-call.mp3"],
+      "volumeDb": -19,
+      "loop": false,
+      "intervalMinSec": 11.0,
+      "intervalMaxSec": 24.0,
+      "playbackRateJitter": 0.05,
+      "stereoPan": true
+    },
+    "sparrow": {
+      "enabled": true,
+      "sourceMode": "synth",
+      "audioUrls": ["/gulshan-e-gulab/audio/sparrow-chirp.mp3"],
+      "volumeDb": -14,
+      "loop": false,
+      "intervalMinSec": 2.8,
+      "intervalMaxSec": 7.5,
+      "playbackRateJitter": 0.14,
+      "stereoPan": true
+    },
+    "parakeet": {
+      "enabled": true,
+      "sourceMode": "synth",
+      "audioUrls": ["/gulshan-e-gulab/audio/parakeet-call.mp3"],
+      "volumeDb": -15,
+      "loop": false,
+      "intervalMinSec": 5.5,
+      "intervalMaxSec": 12.0,
+      "playbackRateJitter": 0.10,
+      "stereoPan": true
+    },
+    "bulbul": {
+      "enabled": true,
+      "sourceMode": "synth",
+      "audioUrls": ["/gulshan-e-gulab/audio/bulbul-song.mp3"],
+      "volumeDb": -14,
+      "loop": false,
+      "intervalMinSec": 4.8,
+      "intervalMaxSec": 10.5,
+      "playbackRateJitter": 0.08,
+      "stereoPan": true
+    },
+    "sunbird": {
+      "enabled": true,
+      "sourceMode": "synth",
+      "audioUrls": ["/gulshan-e-gulab/audio/sunbird-trill.mp3"],
+      "volumeDb": -17,
+      "loop": false,
+      "intervalMinSec": 4.2,
+      "intervalMaxSec": 9.2,
+      "playbackRateJitter": 0.12,
+      "stereoPan": true
+    },
+    "birdWings": {
+      "enabled": true,
+      "sourceMode": "synth",
+      "audioUrls": ["/gulshan-e-gulab/audio/bird-wings.mp3"],
+      "volumeDb": -15,
+      "loop": false,
+      "triggerDistance": 6.5,
+      "cooldownSec": 1.6,
+      "playbackRateJitter": 0.12,
+      "stereoPan": true
+    },
+    "frog": {
+      "enabled": true,
+      "sourceMode": "synth",
+      "audioUrls": ["/gulshan-e-gulab/audio/frog-croak.mp3"],
+      "volumeDb": -14,
+      "loop": false,
+      "intervalMinSec": 3.5,
+      "intervalMaxSec": 8.5,
+      "playbackRateJitter": 0.12,
+      "stereoPan": true
+    },
+    "wetFootsteps": {
+      "enabled": true,
+      "sourceMode": "synth",
+      "audioUrls": [
+        "/gulshan-e-gulab/audio/wet-step-1.mp3",
+        "/gulshan-e-gulab/audio/wet-step-2.mp3",
+        "/gulshan-e-gulab/audio/wet-step-3.mp3"
+      ],
+      "volumeDb": -10,
+      "strideMeters": 0.72,
+      "puddleBoostDb": 3.5,
+      "playbackRateJitter": 0.10
+    }
+  }
+}

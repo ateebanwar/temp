@@ -1,0 +1,192 @@
+{
+  "_meta": {
+    "roomId": "ROOM_5",
+    "roomName": "گُلشنِ معذرت — رخسار کے نام",
+    "description": "18 unique, sincere Urdu apology notes linked to the interactive hero flowers."
+  },
+  "version": 1,
+  "roomTitleUrdu": "گُلشنِ معذرت — رخسار کے نام",
+  "roomSubtitleUrdu": "کچھ لفظ زبان پر نہیں آتے، بس دل میں رہ جاتے ہیں…",
+  "flowers": [
+    {
+      "id": "gul-01",
+      "species": "velvet-crimson-rose",
+      "colorHex": "#b31b38",
+      "glowHex": "#ff7a90",
+      "urduText": "رخسار، میری نادانیوں نے تمہارا دل دکھایا ہے، اور مجھے اس بات کا بے حد افسوس ہے۔",
+      "romanFallback": "رخسار، میری نادانیوں نے تمہارا دل دکھایا ہے، اور مجھے اس بات کا بے حد افسوس ہے۔",
+      "slotIndex": 0,
+      "subtitle": "مخملی سرخ گلاب"
+    },
+    {
+      "id": "gul-02",
+      "species": "ivory-stargazer-lily",
+      "colorHex": "#f8f2e8",
+      "glowHex": "#ffecc7",
+      "urduText": "میں وقت کو پیچھے تو نہیں لے جا سکتا، مگر سچے دل سے معافی مانگ سکتا ہوں۔",
+      "romanFallback": "میں وقت کو پیچھے تو نہیں لے جا سکتا، مگر سچے دل سے معافی مانگ سکتا ہوں۔",
+      "slotIndex": 1,
+      "subtitle": "سفید ستارہ سوسن"
+    },
+    {
+      "id": "gul-03",
+      "species": "blush-pink-peony",
+      "colorHex": "#f3a1b7",
+      "glowHex": "#ffd1df",
+      "urduText": "تمہاری ناراضگی بھی جائز ہے… میں صرف ایک موقع چاہتا ہوں سب کچھ ٹھیک کرنے کا۔",
+      "romanFallback": "تمہاری ناراضگی بھی جائز ہے… میں صرف ایک موقع چاہتا ہوں سب کچھ ٹھیک کرنے کا۔",
+      "slotIndex": 2,
+      "subtitle": "گلابی پیونی"
+    },
+    {
+      "id": "gul-04",
+      "species": "midnight-sapphire-iris",
+      "colorHex": "#355fb8",
+      "glowHex": "#8db4ff",
+      "urduText": "خاموشی سے بڑھ کر کوئی سزا نہیں، کاش میں نے پہلے سمجھ لیا ہوتا۔",
+      "romanFallback": "خاموشی سے بڑھ کر کوئی سزا نہیں، کاش میں نے پہلے سمجھ لیا ہوتا۔",
+      "slotIndex": 3,
+      "subtitle": "نیلا آئرس"
+    },
+    {
+      "id": "gul-05",
+      "species": "golden-amber-dahlia",
+      "colorHex": "#e6a234",
+      "glowHex": "#ffe18c",
+      "urduText": "ہر پھول کی طرح تمہاری مسکراہٹ بھی قیمتی ہے… مجھے معاف کر دو۔",
+      "romanFallback": "ہر پھول کی طرح تمہاری مسکراہٹ بھی قیمتی ہے… مجھے معاف کر دو۔",
+      "slotIndex": 4,
+      "subtitle": "سنہری ڈاہلیا"
+    },
+    {
+      "id": "gul-06",
+      "species": "royal-violet-tulip",
+      "colorHex": "#8a46a8",
+      "glowHex": "#d5a8ff",
+      "urduText": "مجھ سے غلطی ہوئی، میں کوئی بہانہ نہیں کروں گا… بس تمہاری بخشش کا منتظر ہوں۔",
+      "romanFallback": "مجھ سے غلطی ہوئی، میں کوئی بہانہ نہیں کروں گا… بس تمہاری بخشش کا منتظر ہوں۔",
+      "slotIndex": 5,
+      "subtitle": "بنفشی لالہ"
+    },
+    {
+      "id": "gul-07",
+      "species": "coral-peach-hibiscus",
+      "colorHex": "#e86f5c",
+      "glowHex": "#ffbba8",
+      "urduText": "کاش میرے الفاظ اُس دکھ کو کم کر سکیں جو میرے رویے نے تمہیں دیا۔",
+      "romanFallback": "کاش میرے الفاظ اُس دکھ کو کم کر سکیں جو میرے رویے نے تمہیں دیا۔",
+      "slotIndex": 6,
+      "subtitle": "مرجانی گڑہل"
+    },
+    {
+      "id": "gul-08",
+      "species": "champagne-magnolia",
+      "colorHex": "#f2e0c4",
+      "glowHex": "#fff3da",
+      "urduText": "تمہارا احترام میرے لیے سب سے بڑھ کر ہے… میری ہر لغزش پر معذرت خواہ ہوں۔",
+      "romanFallback": "تمہارا احترام میرے لیے سب سے بڑھ کر ہے… میری ہر لغزش پر معذرت خواہ ہوں۔",
+      "slotIndex": 7,
+      "subtitle": "نوری چمپا"
+    },
+    {
+      "id": "gul-09",
+      "species": "dusty-rose-camellia",
+      "colorHex": "#cf6b7e",
+      "glowHex": "#ffbeca",
+      "urduText": "رخسار، اگر میری باتوں نے کبھی تمہاری آنکھوں میں نمی دی ہو، تو مجھے بخش دینا۔",
+      "romanFallback": "رخسار، اگر میری باتوں نے کبھی تمہاری آنکھوں میں نمی دی ہو، تو مجھے بخش دینا۔",
+      "slotIndex": 8,
+      "subtitle": "کیمیلیا گل"
+    },
+    {
+      "id": "gul-10",
+      "species": "royal-violet-tulip",
+      "colorHex": "#6c3896",
+      "glowHex": "#c69eff",
+      "urduText": "دل سے شرمندہ ہوں… آج الفاظ کم ہیں اور ندامت بہت گہری ہے۔",
+      "romanFallback": "دل سے شرمندہ ہوں… آج الفاظ کم ہیں اور ندامت بہت گہری ہے۔",
+      "slotIndex": 9,
+      "subtitle": "شاہی بنفشی لالہ"
+    },
+    {
+      "id": "gul-11",
+      "species": "golden-amber-dahlia",
+      "colorHex": "#f0b84a",
+      "glowHex": "#ffeb9e",
+      "urduText": "میں جان گیا ہوں کہ جلد بازی اور بے خیالی کتنی گہری چوٹ دے جاتی ہے۔",
+      "romanFallback": "میں جان گیا ہوں کہ جلد بازی اور بے خیالی کتنی گہری چوٹ دے جاتی ہے۔",
+      "slotIndex": 10,
+      "subtitle": "زرّیں ڈاہلیا"
+    },
+    {
+      "id": "gul-12",
+      "species": "velvet-crimson-rose",
+      "colorHex": "#941432",
+      "glowHex": "#ff6f8c",
+      "urduText": "جتنا دکھ تم نے سہا ہے، اس کا احساس اب ہر لمحہ مجھے کچوکے لگاتا ہے۔",
+      "romanFallback": "جتنا دکھ تم نے سہا ہے، اس کا احساس اب ہر لمحہ مجھے کچوکے لگاتا ہے۔",
+      "slotIndex": 11,
+      "subtitle": "یاقوتی گلاب"
+    },
+    {
+      "id": "gul-13",
+      "species": "champagne-magnolia",
+      "colorHex": "#f6ebd7",
+      "glowHex": "#fff9eb",
+      "urduText": "پانی کی اس مدھم آواز میں بھی یہی التجا ہے کہ تمہارا دل پھر سے پرسکون ہو جائے۔",
+      "romanFallback": "پانی کی اس مدھم آواز میں بھی یہی التجا ہے کہ تمہارا دل پھر سے پرسکون ہو جائے۔",
+      "slotIndex": 12,
+      "subtitle": "موتی کنول"
+    },
+    {
+      "id": "gul-14",
+      "species": "coral-peach-hibiscus",
+      "colorHex": "#f28770",
+      "glowHex": "#ffc5b3",
+      "urduText": "رخسار، تمہیں ناراض دیکھ کر سب سے زیادہ تکلیف مجھے اپنی غلطی پر ہوتی ہے۔",
+      "romanFallback": "رخسار، تمہیں ناراض دیکھ کر سب سے زیادہ تکلیف مجھے اپنی غلطی پر ہوتی ہے۔",
+      "slotIndex": 13,
+      "subtitle": "شفق گڑہل"
+    },
+    {
+      "id": "gul-15",
+      "species": "midnight-sapphire-iris",
+      "colorHex": "#4b7cd4",
+      "glowHex": "#a3c6ff",
+      "urduText": "کوئی دعویٰ نہیں، کوئی ضد نہیں… صرف ایک جھکی ہوئی نگاہ اور سچی معافی ہے۔",
+      "romanFallback": "کوئی دعویٰ نہیں، کوئی ضد نہیں… صرف ایک جھکی ہوئی نگاہ اور سچی معافی ہے۔",
+      "slotIndex": 14,
+      "subtitle": "شبنم آئرس"
+    },
+    {
+      "id": "gul-16",
+      "species": "blush-pink-peony",
+      "colorHex": "#e688a6",
+      "glowHex": "#ffc2d6",
+      "urduText": "میرا وعدہ ہے کہ آئندہ میں سننے اور سمجھنے میں کبھی کمی نہیں چھوڑوں گا۔",
+      "romanFallback": "میرا وعدہ ہے کہ آئندہ میں سننے اور سمجھنے میں کبھی کمی نہیں چھوڑوں گا۔",
+      "slotIndex": 15,
+      "subtitle": "گلنار پیونی"
+    },
+    {
+      "id": "gul-17",
+      "species": "ivory-stargazer-lily",
+      "colorHex": "#fcf6ec",
+      "glowHex": "#fff3d6",
+      "urduText": "تمہاری قدر میرے دل میں آج بھی اتنی ہی ہے، بس میں اسے نبھانے میں چوک گیا۔",
+      "romanFallback": "تمہاری قدر میرے دل میں آج بھی اتنی ہی ہے، بس میں اسے نبھانے میں چوک گیا۔",
+      "slotIndex": 16,
+      "subtitle": "سفید سوسن"
+    },
+    {
+      "id": "gul-18",
+      "species": "dusty-rose-camellia",
+      "colorHex": "#ba5067",
+      "glowHex": "#ffadc0",
+      "urduText": "بس اتنی سی التجا ہے، رخسار… جب دل مانے تو ایک بار معاف کر دینا۔",
+      "romanFallback": "بس اتنی سی التجا ہے، رخسار… جب دل مانے تو ایک بار معاف کر دینا۔",
+      "slotIndex": 17,
+      "subtitle": "آخری التجا"
+    }
+  ]
+}

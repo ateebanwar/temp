@@ -1,0 +1,116 @@
+{
+  "_meta": {
+    "roomId": "ROOM_5",
+    "roomName": "Gulshan-e-Gulab Wildlife",
+    "roomNameUrdu": "گلشنِ گلاب — پرندے اور تتلیاں",
+    "description": "Single JSON control for counts, colors, scale multipliers, flight altitudes, rest/fly durations, hit radii, and showText flags across all 9 garden species.",
+    "whereToPutAudio": "See public/data/garden-audio.json.",
+    "whereToPutImages": "N/A",
+    "fieldGuide": {
+      "count": "Number of live instances of that species.",
+      "restDurationSec": "[min, max] seconds birds/butterflies rest perched before flying to another spot.",
+      "flightDurationSec": "[min, max] seconds each flight arc takes."
+    }
+  },
+  "schemaVersion": 1,
+  "butterflies": {
+    "count": 24,
+    "scaleMultiplier": 1.55,
+    "minAltitude": 0.48,
+    "maxAltitude": 1.95,
+    "restDurationSec": [1.8, 3.8],
+    "flightDurationSec": [2.4, 4.8],
+    "hitRadius": 0.30,
+    "colors": [
+      "#ff7315", "#1ca7ff", "#ffde24", "#ff4fa3", "#1ee0a8", "#a855ff",
+      "#ff2e4c", "#ff9e2c", "#38e8ff", "#f472b6", "#a3e635", "#fbbf24",
+      "#fb7185", "#818cf8", "#fff3d1", "#ff5f8d", "#00e5a3", "#ffe156",
+      "#c084fc", "#ff6b35", "#56cfe1", "#f72585", "#80ffdb", "#ffd166"
+    ]
+  },
+  "pigeons": {
+    "count": 8,
+    "colorHex": "#f7f7f5",
+    "accentColorHex": "#e6e2dc",
+    "scaleMultiplier": 1.15,
+    "minFlightAltitude": 1.45,
+    "maxFlightAltitude": 2.95,
+    "restDurationSec": [3.5, 7.5],
+    "flightDurationSec": [2.2, 4.2],
+    "hitRadius": 0.36,
+    "showText": true
+  },
+  "sparrows": {
+    "count": 18,
+    "scaleMultiplier": 1.15,
+    "minFlightAltitude": 1.25,
+    "maxFlightAltitude": 2.75,
+    "restDurationSec": [2.8, 6.5],
+    "flightDurationSec": [1.6, 3.2],
+    "hitRadius": 0.32,
+    "showText": false,
+    "palette": ["#a46c43", "#ffd23f", "#4ea8ff", "#ff5d73", "#c88a55"]
+  },
+  "koels": {
+    "count": 3,
+    "scaleMultiplier": 1.15,
+    "minFlightAltitude": 1.65,
+    "maxFlightAltitude": 2.85,
+    "restDurationSec": [4.5, 9.0],
+    "flightDurationSec": [2.5, 4.5],
+    "hitRadius": 0.36,
+    "showText": true
+  },
+  "parakeets": {
+    "count": 4,
+    "colorHex": "#28c74f",
+    "beakColorHex": "#e63946",
+    "scaleMultiplier": 1.12,
+    "minFlightAltitude": 1.45,
+    "maxFlightAltitude": 2.75,
+    "restDurationSec": [3.2, 6.8],
+    "flightDurationSec": [2.0, 3.8],
+    "hitRadius": 0.34,
+    "showText": true
+  },
+  "bulbuls": {
+    "count": 4,
+    "colorHex": "#4d382d",
+    "ventColorHex": "#e62e3d",
+    "scaleMultiplier": 1.12,
+    "minFlightAltitude": 1.35,
+    "maxFlightAltitude": 2.65,
+    "restDurationSec": [3.0, 6.0],
+    "flightDurationSec": [1.8, 3.5],
+    "hitRadius": 0.32,
+    "showText": false
+  },
+  "sunbirds": {
+    "count": 4,
+    "colorHex": "#12b886",
+    "chestColorHex": "#ffd43b",
+    "scaleMultiplier": 1.22,
+    "minFlightAltitude": 0.95,
+    "maxFlightAltitude": 2.15,
+    "restDurationSec": [2.2, 4.5],
+    "flightDurationSec": [1.8, 3.4],
+    "hitRadius": 0.30,
+    "showText": false
+  },
+  "swans": {
+    "count": 4,
+    "placement": "front_of_waterfall",
+    "scaleMultiplier": 1.12,
+    "hitRadius": 0.48,
+    "showText": false
+  },
+  "frogs": {
+    "count": 7,
+    "frontWaterfallCount": 4,
+    "pathwayCount": 3,
+    "scaleMultiplier": 1.48,
+    "hopIntervalSec": [1.8, 4.2],
+    "hitRadius": 0.28,
+    "showText": true
+  }
+}
